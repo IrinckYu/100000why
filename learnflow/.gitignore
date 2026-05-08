@@ -1,0 +1,7 @@
+backend/config.py
+backend/.env
+.env
+__pycache__/
+*.pyc
+*.log
+server.*.log
